@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!--Created with JFLAP 7.1.-->
+<structure>
+	<type>fa</type>
+	<automaton>
+		<!--The list of states.-->
+		<state id="0" name="q0">
+			<x>50.0</x>
+			<y>150.0</y>
+			<initial/>
+		</state>
+		<state id="1" name="Intro">
+			<x>200.0</x>
+			<y>75.0</y>
+		</state>
+		<state id="2" name="Verse">
+			<x>350.0</x>
+			<y>150.0</y>
+		</state>
+		<state id="3" name="Chorus">
+			<x>500.0</x>
+			<y>150.0</y>
+		</state>
+		<state id="4" name="Bridge">
+			<x>500.0</x>
+			<y>275.0</y>
+		</state>
+		<state id="5" name="Outro">
+			<x>650.0</x>
+			<y>150.0</y>
+			<final/>
+		</state>
+		<!--The list of transitions.-->
+		<transition>
+			<from>0</from>
+			<to>1</to>
+			<read>i</read>
+		</transition>
+		<transition>
+			<from>0</from>
+			<to>2</to>
+			<read>v</read>
+		</transition>
+		<transition>
+			<from>1</from>
+			<to>2</to>
+			<read>v</read>
+		</transition>
+		<transition>
+			<from>2</from>
+			<to>2</to>
+			<read>v</read>
+		</transition>
+		<transition>
+			<from>2</from>
+			<to>3</to>
+			<read>c</read>
+		</transition>
+		<transition>
+			<from>2</from>
+			<to>5</to>
+			<read>o</read>
+		</transition>
+		<transition>
+			<from>3</from>
+			<to>2</to>
+			<read>v</read>
+		</transition>
+		<transition>
+			<from>3</from>
+			<to>3</to>
+			<read>c</read>
+		</transition>
+		<transition>
+			<from>3</from>
+			<to>4</to>
+			<read>b</read>
+		</transition>
+		<transition>
+			<from>3</from>
+			<to>5</to>
+			<read>o</read>
+		</transition>
+		<transition>
+			<from>4</from>
+			<to>3</to>
+			<read>c</read>
+		</transition>
+		<transition>
+			<from>4</from>
+			<to>5</to>
+			<read>o</read>
+		</transition>
+	</automaton>
+</structure>
